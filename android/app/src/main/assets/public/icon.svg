@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#2b3040" />
+      <stop offset="100%" stop-color="#0a0a0c" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="55%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <rect x="18" y="18" width="476" height="476" rx="82" fill="none" stroke="#facc15" stroke-width="10" />
+  <!-- Comic Starburst -->
+  <polygon
+    points="256,56 298,144 394,102 356,198 456,240 364,292 406,386 306,356 256,452 206,356 106,386 148,292 56,240 156,198 118,102 214,144"
+    fill="#ef4444"
+    stroke="#0a0a0c"
+    stroke-width="16"
+    stroke-linejoin="round"
+  />
+  <polygon
+    points="256,108 286,176 356,150 328,218 398,248 330,282 356,348 288,324 256,392 224,324 156,348 182,282 114,248 184,218 156,150 226,176"
+    fill="url(#gold)"
+    stroke="#0a0a0c"
+    stroke-width="12"
+    stroke-linejoin="round"
+  />
+  <!-- Crossed Gladius Blades -->
+  <g stroke="#0a0a0c" stroke-width="12" stroke-linejoin="round">
+    <polygon points="154,358 174,378 358,194 374,150 330,166" fill="#f8fafc" />
+    <polygon points="358,358 338,378 154,194 138,150 182,166" fill="#f8fafc" />
+  </g>
+  <!-- Center Buckler Crest -->
+  <circle cx="256" cy="256" r="56" fill="#2563eb" stroke="#0a0a0c" stroke-width="14" />
+  <circle cx="256" cy="256" r="32" fill="#facc15" stroke="#0a0a0c" stroke-width="10" />
+  <circle cx="256" cy="256" r="12" fill="#faf3e0" stroke="#0a0a0c" stroke-width="6" />
+</svg>

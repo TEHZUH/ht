@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Hades Time Arena</string>
+    <string name="title_activity_main">Hades Time Arena</string>
+    <string name="package_name">com.crucible.wrathofmyth</string>
+    <string name="custom_url_scheme">com.crucible.wrathofmyth</string>
+</resources>

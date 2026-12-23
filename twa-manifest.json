@@ -1,0 +1,46 @@
+{
+  "packageId": "com.crucible.wrathofmyth",
+  "host": "crucible-arena.example.com",
+  "name": "Hades Time Arena",
+  "launcherName": "Hades Time Arena",
+  "display": "fullscreen",
+  "themeColor": "#0a0a0c",
+  "themeColorDark": "#0a0a0c",
+  "navigationColor": "#0a0a0c",
+  "navigationColorDark": "#0a0a0c",
+  "navigationDividerColor": "#0a0a0c",
+  "navigationDividerColorDark": "#0a0a0c",
+  "backgroundColor": "#0a0a0c",
+  "enableNotifications": false,
+  "startUrl": "/",
+  "iconUrl": "https://crucible-arena.example.com/pwa-512x512.png",
+  "maskableIconUrl": "https://crucible-arena.example.com/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "crucible"
+  },
+  "appVersionCode": 1,
+  "appVersionName": "1.0.0",
+  "shortcuts": [
+    {
+      "name": "Enter Arena",
+      "shortName": "Play",
+      "url": "/",
+      "chosenIconUrl": "https://crucible-arena.example.com/pwa-192x192.png"
+    }
+  ],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://crucible-arena.example.com/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://crucible-arena.example.com/",
+  "minSdkVersion": 21,
+  "orientation": "default"
+}

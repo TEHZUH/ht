@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hades Arena Gladiator",
+  "description": "Battle waves of ruthless enemies and epic bosses in an intense, fast-paced combat arena challenge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
