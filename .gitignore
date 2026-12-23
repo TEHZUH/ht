@@ -9,4 +9,5 @@ coverage/
 *.jks
 *.keystore
 android/keystore.properties
+release/
 

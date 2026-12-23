@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "com.crucible.wrathofmyth"
+    namespace = "com.tehzuh.hadestimearena"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.crucible.wrathofmyth"
+        applicationId "com.tehzuh.hadestimearena"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
