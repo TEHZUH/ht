@@ -1,6 +1,6 @@
 # Google Play Store Android App Bundle (`.aab`) Guide
 
-**Hades Time Arena** is configured as a standalone native Android Capacitor project (`android/`, package ID `com.crucible.wrathofmyth`) with offline-bundled fonts and assets, immersive edge-to-edge fullscreen gameplay, native Android haptics, hardware back-button pause handling, wake lock, touch controls, and Bluetooth/USB gamepad support.
+**Hades Time Arena** is configured as a standalone native Android Capacitor project (`android/`, package ID `com.tehzuh.hadestimearena`) with offline-bundled fonts and assets, immersive edge-to-edge fullscreen gameplay, native Android haptics, hardware back-button pause handling, wake lock, touch controls, and Bluetooth/USB gamepad support.
 
 ---
 
@@ -61,7 +61,7 @@ This builds the web app, syncs it into `android/`, compiles `bundleRelease`, ver
 
 ## Google Play Listing & Compliance Summary
 - **App Name**: `Hades Time Arena`
-- **Package ID**: `com.crucible.wrathofmyth`
+- **Package ID**: `com.tehzuh.hadestimearena`
 - **Version**: `1.0.0` (`versionCode 1`)
 - **Target / Compile SDK**: API 36 (Android 16) · **Min SDK**: API 24 (Android 7.0)
 - **Category**: Games → Action

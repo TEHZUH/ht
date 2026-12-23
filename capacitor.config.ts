@@ -1,7 +1,7 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'com.crucible.wrathofmyth',
+  appId: 'com.tehzuh.hadestimearena',
   appName: 'Hades Time Arena',
   webDir: 'dist',
   backgroundColor: '#0a0a0c',

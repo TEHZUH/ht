@@ -1,4 +1,4 @@
-package com.crucible.wrathofmyth;
+package com.tehzuh.hadestimearena;
 
 import android.graphics.Color;
 import android.os.Bundle;
